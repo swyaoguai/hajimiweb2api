@@ -1,0 +1,11 @@
+# Gemini 代理运行依赖
+# 安装：pip install -r requirements.txt
+fastapi>=0.110
+uvicorn>=0.29
+curl-cffi>=0.7
+loguru>=0.7
+orjson>=3.10
+pydantic>=2.6
+
+# 可选：面板「一键接入」从浏览器读取 Cookie 需要
+browser-cookie3>=0.19

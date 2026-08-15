@@ -1,0 +1,21 @@
+# 运行时产物
+proxy.pid
+gemini.log
+
+# 打包产物
+*.zip
+
+# 工具内部数据
+.freebuff/
+
+# 凭证（含 Cookie / 密码，切勿提交）
+gemini_config.json
+# 会话保持元数据（Gemini 会话 cid/rid/rcid）
+gemini_sessions.json
+*.json.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
